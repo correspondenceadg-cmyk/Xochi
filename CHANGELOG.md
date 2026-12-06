@@ -40,3 +40,7 @@
 - Fixed Go server compile errors.
 - Made signed release APK the default Android workflow.
 - Removed debug APK workflow.
+
+## [1.0.7] - 2026-12-06
+### Security
+- Upgraded Go to 1.26.11 to fix GO-2026-6859.
