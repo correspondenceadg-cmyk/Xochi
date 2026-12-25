@@ -6,7 +6,7 @@
 
 ## [1.0.2] - 2026-11-02
 ### Added
-- Dynamic PWA deployment (supports both GitHub Pages and Vercel seamlessly).
+- Dynamic PWA deployment (supports both GitHub Pages and Vercel).
 - Root `vercel.json` for monorepo build configuration.
 
 ## [1.0.1] - 2026-11-02
